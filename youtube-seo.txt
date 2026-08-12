@@ -1,0 +1,31 @@
+========================================
+YOUTUBE UPLOAD DETAILS
+========================================
+
+TITLE:
+Build a Beautiful School Login Page with HTML & CSS | Responsive Beginner UI Project
+
+----------------------------------------
+TAGS:
+html css login page, school login page html css, responsive login form, html css project for beginners, login page design, web design tutorial, frontend project, html css tutorial, coding for beginners, ui design html css, login form html css, mobile responsive login page, web development project, html css javascript projects, coding youtube
+
+----------------------------------------
+DESCRIPTION:
+In this video, you will learn how to create a beautiful and modern School Login Page using HTML and CSS.
+
+✅ What you will learn:
+- Clean and modern login UI design
+- Responsive layout for mobile and desktop
+- Beautiful form styling with CSS
+- Beginner-friendly HTML & CSS structure
+
+⏱️ Perfect for beginners who want a complete UI project for their portfolio or YouTube practice.
+
+📁 Project Name: 1SchoolLoginPage
+🛠️ Tech Used: HTML, CSS
+
+👉 Like, Share & Subscribe for more HTML CSS JS beginner projects!
+
+#HTML #CSS #LoginPage #WebDevelopment #CodingForBeginners #Frontend
+
+========================================
